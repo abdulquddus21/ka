@@ -3,6 +3,7 @@
   padding: 40px 30px;
   width: 450px;
   border-radius: 50px;
+
 }
 
 body {
@@ -10,6 +11,7 @@ body {
   align-items: center;
   justify-content: center;
   height: 100vh;
+  background-color: rgb(170, 139, 112);
 }
 
 .text-hamster {
@@ -26,6 +28,7 @@ body {
   justify-content: space-between;
   margin-top: 56px;
   color: white;
+  
 }
 
 .components-hamster div {
@@ -38,6 +41,8 @@ body {
   justify-content: center;
   row-gap: 10px;
   height: 60px;
+  box-shadow: 0 0 20px 5px rgba(255, 215, 0, 0.8);
+
 }
 
 .coin1 {
@@ -46,6 +51,7 @@ body {
   font-style: Medium;
   font-size: 11px;
   letter-spacing: -2%;
+  
 }
 
 .coin2 {
@@ -123,4 +129,71 @@ body {
     background-color: transparent;
     border: none;
   }
+}
+
+.upgrade-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  top: 200px;
+  border-radius: 20px;
+  background-color: #32363c;
+  z-index: 100000000;
+  margin-right: 100px;
+  position: absolute;
+
+}
+
+.upgrade-item {
+  background: none;
+  border-radius: 15px;
+  padding: 15px 20px;
+  display: flex;
+  border: 2px solid white;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+
+
+.upgrade-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.upgrade-level {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  min-width: 45px;
+}
+
+.upgrade-icon {
+  font-size: 28px;
+  border-radius: 50%;
+  color: white;
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upgrade-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.upgrade-cost {
+  color: #ffd700;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.upgrade-coin {
+  font-size: 24px;
 }
